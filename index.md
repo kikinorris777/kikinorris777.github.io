@@ -17,7 +17,7 @@ My GitHub page is https://github.com/kikinorris777.
 * Lab 6 
     
     *Sandwich Maker Program*
-    The sandwich lab was fun because it took something simple in real life and turned it into a step-by-step logical process. I liked breaking down theingredients and operation into clear instructions, because it made me realize how picky computers really are. This lab helped me practice sequencing, user input, and handling small details that affect the entire program. It showed me how important clarity and precision are when writing code.
+    The sandwich lab was fun because it took something simple in real life and turned it into a step-by-step logical process. I liked breaking down the ingredients and operation into clear instructions, because it made me realize how picky computers really are. This lab helped me practice sequencing, user input, and handling small details that affect the entire program. It showed me how important clarity and precision are when writing code.
 
 
 * Lab 7
